@@ -1,0 +1,196 @@
+[
+  {"id":1,"name":"Frontlines Media","category":"EdTech","industry":"Education","location":"Hyderabad","employees":120,"details":"EdTech startup focused on interactive learning platforms and LMS solutions."},
+  {"id":2,"name":"TCS","category":"IT Services","industry":"Consulting","location":"Mumbai","employees":5000,"details":"Large IT services and consulting firm offering enterprise solutions globally."},
+  {"id":3,"name":"InstaPay","category":"FinTech","industry":"Payments","location":"Bengaluru","employees":300,"details":"Digital payments platform providing fast and secure transactions for SMBs."},
+  {"id":4,"name":"GreenFoods","category":"FoodTech","industry":"Food","location":"Chennai","employees":45,"details":"Sustainable food startup providing farm-to-fork subscription boxes."},
+  {"id":5,"name":"NanoTech Labs","category":"R&D","industry":"Research","location":"Hyderabad","employees":60,"details":"Research & development firm working on nanomaterials and sensors."},
+  {"id":6,"name":"Skyline","category":"RealEstate","industry":"Property","location":"Mumbai","employees":220,"details":"Real estate developer focused on residential and commercial projects."},
+  {"id":7,"name":"EduSpark","category":"EdTech","industry":"Education","location":"Delhi","employees":90,"details":"Online tutoring and upskilling platform for students and professionals."},
+  {"id":8,"name":"BlueWave","category":"SaaS","industry":"Software","location":"Bengaluru","employees":150,"details":"B2B SaaS company building sales & CRM productivity tools."},
+  {"id":9,"name":"AgroPlus","category":"AgriTech","industry":"Agriculture","location":"Hyderabad","employees":30,"details":"AgriTech solutions for smallholder farmers: analytics and supply chain."},
+  {"id":10,"name":"CareHealth","category":"HealthTech","industry":"Healthcare","location":"Chennai","employees":410,"details":"Healthcare platform offering telemedicine and clinic management solutions."},
+  {"id":11,"name":"ByteSoft","category":"SaaS","industry":"Software","location":"Bengaluru","employees":85,"details":"Small SaaS startup focused on developer tools and observability."},
+  {"id":12,"name":"Farmio","category":"AgriTech","industry":"Agriculture","location":"Pune","employees":25,"details":"Agri marketplace connecting farmers to buyers and logistics."},
+  {
+    "id": 13,
+    "name": "TechNova Systems",
+    "category": "SaaS",
+    "industry": "Software",
+    "location": "Hyderabad",
+    "employees": 200,
+    "details": "Cloud-based automation platform offering workflow optimization for enterprises."
+  },
+  {
+    "id": 14,
+    "name": "FinSolve",
+    "category": "FinTech",
+    "industry": "Banking",
+    "location": "Mumbai",
+    "employees": 170,
+    "details": "Provides AI-powered financial analytics and fraud detection tools for banks."
+  },
+  {
+    "id": 15,
+    "name": "UrbanCart",
+    "category": "E-Commerce",
+    "industry": "Retail",
+    "location": "Bengaluru",
+    "employees": 320,
+    "details": "Online retail marketplace offering same-day hyperlocal delivery in major cities."
+  },
+  {
+    "id": 16,
+    "name": "HealthPro Labs",
+    "category": "HealthTech",
+    "industry": "Healthcare",
+    "location": "Pune",
+    "employees": 90,
+    "details": "Provides digital diagnostic tools and remote-monitoring solutions for clinics."
+  },
+  {
+    "id": 17,
+    "name": "AeroLink",
+    "category": "Aviation",
+    "industry": "Transport",
+    "location": "Delhi",
+    "employees": 550,
+    "details": "Aviation logistics company specializing in cargo route optimization and tracking."
+  },
+  {
+    "id": 18,
+    "name": "QuantumByte",
+    "category": "R&D",
+    "industry": "Research",
+    "location": "Hyderabad",
+    "employees": 60,
+    "details": "Works on quantum computing use-cases for encryption and distributed systems."
+  },
+  {
+    "id": 19,
+    "name": "EcoCharge",
+    "category": "Energy",
+    "industry": "Renewables",
+    "location": "Chennai",
+    "employees": 230,
+    "details": "Renewable energy startup specializing in solar charge storage technologies."
+  },
+  {
+    "id": 20,
+    "name": "SkillBoost",
+    "category": "EdTech",
+    "industry": "Education",
+    "location": "Mumbai",
+    "employees": 130,
+    "details": "E-learning platform for corporate upskilling and gamified professional training."
+  },
+  {
+    "id": 21,
+    "name": "QuickServe Foods",
+    "category": "FoodTech",
+    "industry": "Food",
+    "location": "Hyderabad",
+    "employees": 85,
+    "details": "Cloud kitchen chain offering AI-based delivery optimization and forecasting."
+  },
+  {
+    "id": 22,
+    "name": "AutoDrive AI",
+    "category": "AI",
+    "industry": "Automotive",
+    "location": "Bengaluru",
+    "employees": 150,
+    "details": "Develops AI-based autonomous driving systems for electric vehicle manufacturers."
+  },
+  {
+    "id": 23,
+    "name": "SecureNet",
+    "category": "Cybersecurity",
+    "industry": "Security",
+    "location": "Delhi",
+    "employees": 100,
+    "details": "Cybersecurity provider offering threat intelligence and SOC automation."
+  },
+  {
+    "id": 24,
+    "name": "FarmFresh Connect",
+    "category": "AgriTech",
+    "industry": "Agriculture",
+    "location": "Pune",
+    "employees": 40,
+    "details": "Digital marketplace connecting farmers to wholesalers with real-time pricing."
+  },
+  {
+    "id": 25,
+    "name": "BuildSphere",
+    "category": "RealEstate",
+    "industry": "Infrastructure",
+    "location": "Hyderabad",
+    "employees": 270,
+    "details": "Infrastructure development company focused on smart homes and commercial spaces."
+  },
+  {
+    "id": 26,
+    "name": "PayMint",
+    "category": "FinTech",
+    "industry": "Payments",
+    "location": "Chennai",
+    "employees": 150,
+    "details": "UPI-based payment aggregator offering merchant settlement automation."
+  },
+  {
+    "id": 27,
+    "name": "VisionSoft",
+    "category": "SaaS",
+    "industry": "AI",
+    "location": "Pune",
+    "employees": 100,
+    "details": "AI-based computer vision tools for manufacturing and surveillance use-cases."
+  },
+  {
+    "id": 28,
+    "name": "EduWave",
+    "category": "EdTech",
+    "industry": "Education",
+    "location": "Delhi",
+    "employees": 60,
+    "details": "Online platform offering recorded courses and real-time exam analytics."
+  },
+  {
+    "id": 29,
+    "name": "MediPlus",
+    "category": "HealthTech",
+    "industry": "Medical",
+    "location": "Mumbai",
+    "employees": 200,
+    "details": "Telemedicine service offering AI-assisted doctor consultation scheduling."
+  },
+  {
+    "id": 30,
+    "name": "BrightHire",
+    "category": "HRTech",
+    "industry": "Recruitment",
+    "location": "Hyderabad",
+    "employees": 45,
+    "details": "AI-enhanced hiring platform helping companies screen candidates efficiently."
+  },
+  {
+    "id": 31,
+    "name": "GoWheels",
+    "category": "Transport",
+    "industry": "Automotive",
+    "location": "Chennai",
+    "employees": 500,
+    "details": "Electric scooter rental network with real-time fleet tracking."
+  },
+  {
+    "id": 32,
+    "name": "AquaPure",
+    "category": "Environment",
+    "industry": "WaterTech",
+    "location": "Bengaluru",
+    "employees": 55,
+    "details": "Develops IoT-based water purification and home filtration systems."
+  }
+  
+  
+]
